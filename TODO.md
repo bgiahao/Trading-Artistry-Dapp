@@ -13,7 +13,7 @@
 
 - [ ] Trading Artistry branding, five-item sidebar navigation, Dashboard, Journal, Trading Performance Analytics, trading information and trusted Links pages are available.
 - [ ] Client-side mock/state data keeps the interface immediate without depending on server API calls.
-- [ ] Account setup supports initial capital, deposit/withdraw actions, immutable cash history, timezone selection and personalized account presets.
+- [x] Account setup supports initial capital, deposit/withdraw actions, immutable cash history, timezone selection and personalized account presets.
 - [ ] Trade entry/edit supports Trading Fee / Commission and Swap / Overnight Fee, and calculates Net PnL = Gross PnL - Trading Fee - Swap Fee; win rate, equity curve, R-Multiple and drawdown use Net PnL.
 - [ ] Real-time market session ticker shows Sydney, Tokyo, London and New York Open/Closed state, London-New York overlap, and Auto/UTC/Asia/Saigon timezone choices.
 - [ ] Light/Dark theme toggle and basic profile settings (name, email, avatar initials and defaults) are available.
@@ -73,3 +73,5 @@
 - [x] Global Filter & Date Range controls are interactive: Filter supports all/win/loss/breakeven/open, Date Range supports ALL/YTD/MONTH/WEEK, and account selection supports multi-account checkboxes. The resulting filtered trade set drives KPI cards, equity curves, calendar PnL, analytics and Trade Log.
 - [x] Dashboard and Daily Journal calendar month arrows update current month/year and render the correct days, PnL totals and trade counts for the selected month.
 - [x] Dashboard Performance Overview replaces the first eight KPI cards with, in order: Net P&L ($ & %), Expectancy (R), Win Rate with wins/losses/breakevens, Profit Factor, Max Drawdown ($/%/R), Avg Realized R with Planned R:R and Win/Loss R detail, Total Trades with open-count context, and Rule & Setup Edge compliance. Metrics use the globally filtered client-side trade set and selected-account starting capital; a small-sample warning appears below 20 closed trades.
+
+- [x] Settings workspace provides separate General Settings and Accounts & Capital tabs, persists preferences and cash-flow history in localStorage, and synchronizes account balances with client-side trade P&L.
