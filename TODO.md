@@ -72,3 +72,4 @@
 
 - [x] Global Filter & Date Range controls are interactive: Filter supports all/win/loss/breakeven/open, Date Range supports ALL/YTD/MONTH/WEEK, and account selection supports multi-account checkboxes. The resulting filtered trade set drives KPI cards, equity curves, calendar PnL, analytics and Trade Log.
 - [x] Dashboard and Daily Journal calendar month arrows update current month/year and render the correct days, PnL totals and trade counts for the selected month.
+- [x] Dashboard Performance Overview replaces the first eight KPI cards with, in order: Net P&L ($ & %), Expectancy (R), Win Rate with wins/losses/breakevens, Profit Factor, Max Drawdown ($/%/R), Avg Realized R with Planned R:R and Win/Loss R detail, Total Trades with open-count context, and Rule & Setup Edge compliance. Metrics use the globally filtered client-side trade set and selected-account starting capital; a small-sample warning appears below 20 closed trades.
