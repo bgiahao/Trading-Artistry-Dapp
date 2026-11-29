@@ -75,3 +75,5 @@
 - [x] Dashboard Performance Overview replaces the first eight KPI cards with, in order: Net P&L ($ & %), Expectancy (R), Win Rate with wins/losses/breakevens, Profit Factor, Max Drawdown ($/%/R), Avg Realized R with Planned R:R and Win/Loss R detail, Total Trades with open-count context, and Rule & Setup Edge compliance. Metrics use the globally filtered client-side trade set and selected-account starting capital; a small-sample warning appears below 20 closed trades.
 
 - [x] Settings workspace provides separate General Settings and Accounts & Capital tabs, persists preferences and cash-flow history in localStorage, and synchronizes account balances with client-side trade P&L.
+
+- [x] Settings Tab 2 supports Master/Sub-Accounts, two-step internal transfers, immutable transfer-in/out cash ledger, and soft-delete/restore for sub-accounts.
